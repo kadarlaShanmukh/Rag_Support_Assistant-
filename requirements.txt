@@ -1,8 +1,7 @@
 streamlit
-langchain==0.2.0
-langchain-community==0.2.0
+langchain
+langchain-community
 langchain-groq
 chromadb
 sentence-transformers
 pypdf
-torch==2.2.2
